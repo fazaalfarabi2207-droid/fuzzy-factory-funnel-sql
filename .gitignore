@@ -1,0 +1,12 @@
+# Raw data is downloaded from Maven Analytics, not committed
+data/*.csv
+*.csv
+
+# SSMS / Windows clutter
+*.ssmssqlproj
+*.sqlsuo
+*.user
+.vs/
+Thumbs.db
+desktop.ini
+.DS_Store
